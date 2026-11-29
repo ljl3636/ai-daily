@@ -143,5 +143,10 @@
   "count": 5,
   "overview": "Meta开源PR自动审批系统GreenLight，Azure AI网关正式GA",
   "updated": "2026-11-28 17:47"
+ },
+ "2026-11-29": {
+  "count": 7,
+  "overview": "Anthropic推PR审查代理Claude Ship，Google MaxText支持1400万token长上下文",
+  "updated": "2026-11-29 16:33"
  }
 }

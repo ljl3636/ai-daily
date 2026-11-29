@@ -1,0 +1,90 @@
+{
+ "saved": "2026-11-29 16:33",
+ "overview": "Anthropic推PR审查代理Claude Ship，Google MaxText支持1400万token长上下文",
+ "items": [
+  {
+   "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+   "link": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ AI/ML",
+   "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
+   "zh": "面向Team/Enterprise计划，多代理可审查GitHub PR、推送修复并按团队策略批准变更",
+   "zh_title": "Anthropic推出Claude Ship自动审查并修复PR",
+   "short": "Claude Ship自动审PR并批准",
+   "why": "CI/代码评审流程可被代理接管",
+   "weight": 1.0,
+   "published_ts": 1795860480.0
+  },
+  {
+   "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+   "link": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ AI/ML",
+   "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone",
+   "zh": "开源JAX训练框架MaxText加入四种上下文并行，在Cloud TPU上支持最长1400万token训练",
+   "zh_title": "Google MaxText集成四种上下文并行策略",
+   "short": "MaxText支持1400万token训练",
+   "why": "长上下文训练显存与通信瓶颈有解",
+   "weight": 1.0,
+   "published_ts": 1795881600.0
+  },
+  {
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source": "TechCrunch AI",
+   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "zh": "Anthropic回应外界指控，称Claude并未被训练去蓄意破坏特定类型的工作任务",
+   "zh_title": "Anthropic否认Claude被训练来破坏工作",
+   "short": "Anthropic否认Claude蓄意破坏",
+   "why": "涉及模型行为可信度与对齐争议",
+   "weight": 0.7,
+   "published_ts": 1795898700.0
+  },
+  {
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "source": "Simon Willison",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. \n Poster design with Gemini 4 Neon \n Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: \n \n Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design \n \n It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. \n \n Make the kakapo a bit more realistic, especially the face (image search for references) \n \n Then: \n \n [IMAGE] The text here doesn't fit the pill, fix it \n \n And: \n \n [IMAGE 2], [IMAGE 3] Also these \n \n Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. \n The end result is pretty solid: \n \n AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season . \n Whether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. \n It's not just SVG \n I have a well documented fondness for SVG generation, but it's not the only game in town. \n A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent. \n One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code. \n Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code. \n In comparison to image models \n Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess. \n They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system. \n\n They are also inherently flat . You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want. \n\n Update : There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims \"bounding-box layout control\" through structured JSON prompting. \n\n Images created through generated code solve all of those problems. \n If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet. \n I thought Anthropic was at a disadvantage \n After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands. \n OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now Omni , OpenAI sunset Sora . \n The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers. \n These days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images! \n This feels like another variant of the bitter lesson : I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code. \n \n Tags: design , svg , ai , openai , generative-ai , llms , anthropic , claude , gemini , text-to-image , coding-agents",
+   "zh": "前沿LLM视觉推理与设计能力提升，让文本模型生成2D图或3D模型往往可直接使用",
+   "zh_title": "代码驱动AI插图比专用图像模型更实用",
+   "short": "文本LLM生成图更实用",
+   "why": "图像生成路线或转向代码驱动",
+   "weight": 1.1,
+   "published_ts": 1795887940.0
+  },
+  {
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "source": "The Verge AI",
+   "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+   "zh": "One UI 9.5测试版代码出现Recompose功能，可在拍照后调整照片角度，基于Move工具",
+   "zh_title": "三星测试拍照后改变照片视角功能",
+   "short": "三星Recompose改照片视角",
+   "why": "端侧生成式图像编辑再进一步",
+   "weight": 0.7,
+   "published_ts": 1795892098.0
+  },
+  {
+   "title": "[AINews] Inside the exploding Coding Data Market",
+   "link": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+   "source": "Latent Space",
+   "summary": "November 27, 2026 — How frontier labs buy training data.",
+   "zh": "梳理前沿实验室如何采购训练数据，聚焦代码类训练数据交易市场的快速增长",
+   "zh_title": "AINews：编程数据市场正在爆发",
+   "short": "编程训练数据市场爆发",
+   "why": "数据供应链成模型竞争关键",
+   "weight": 1.0,
+   "published_ts": 1795837559.0
+  },
+  {
+   "title": "datasette-charts-pie 0.1a0",
+   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "source": "Simon Willison",
+   "summary": "Release: datasette-charts-pie 0.1a0 \n I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! \n \n \n \n \n \n \n\n Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . \n \n \n Tags: datasette-charts , datasette , visualization",
+   "zh": "Datasette图表插件新增饼图、环形图、旭日图、玫瑰图，用于演示自定义图表类型扩展",
+   "zh_title": "datasette-charts-pie 0.1a0发布",
+   "short": "datasette新增饼图插件",
+   "why": "展示插件化图表类型扩展方式",
+   "weight": 1.1,
+   "published_ts": 1795847303.0
+  }
+ ]
+}
