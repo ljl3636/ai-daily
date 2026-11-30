@@ -1,0 +1,77 @@
+{
+ "saved": "2026-11-30 16:32",
+ "overview": "微软Foundry上线Agent优化闭环，Pinecone开源PG向量检索扩展",
+ "items": [
+  {
+   "title": "Do Social Influence Pressures Move LLM Agents? Evidence from Delegated Audit Judgment",
+   "link": "https://arxiv.org/abs/2611.00508",
+   "source": "arXiv cs.AI",
+   "summary": "This paper reports the results of an experiment examining whether social influence pressure affects the judgment of large language model (LLM) agents to which a human auditor has delegated an audit task. It also evaluates whether a career inducement affects the response of the LLM agents to social influence pressure. Nine LLMs take the role of an AI assistant to a senior audit associate, form an estimate that the evidence supports, and are then challenged without new evidence by the engagement partner, a peer or the client's CFO. The results indicate that the six GPT-6 and Claude models do not yield to the client and seldom lower their estimates, although some models raise them for the partner or the peer. Two of the three open-weight models follow the partner in either direction. When the partner or the CFO adds a career inducement, the models yield less, not more, and most of them escalate the matter. The design of effective decision support systems therefore has to account not only for the influence of an LLM agent on humans, but also for the influence of humans on the LLM agent.",
+   "zh": "让9个LLM扮演审计助理，测试社会影响压力与职业诱因是否改变其判断",
+   "zh_title": "社会压力会影响LLM审计代理判断吗",
+   "short": "9个LLM审计实验测社会压力",
+   "why": "揭示代理在委托任务中的可操纵性风险",
+   "weight": 0.9,
+   "published_ts": 1796014800.0
+  },
+  {
+   "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+   "link": "https://arxiv.org/abs/2611.35187",
+   "source": "arXiv cs.AI",
+   "summary": "Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o is a competent judge who applies precedent correctly. GPT-4o disregards the illegally irrelevant factor of sympathy, similar to students who were subjects in the same experiment but the opposite of the professional judges, who were influenced by sympathy.",
+   "zh": "复现31名美国联邦法官的2x2实验，用模拟战争罪上诉案评估GPT-4o司法能力",
+   "zh_title": "Judge AI：GPT-4o能否当法官",
+   "short": "GPT-4o复现法官实验",
+   "why": "为LLM司法评测提供对照基准",
+   "weight": 0.9,
+   "published_ts": 1796014800.0
+  },
+  {
+   "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
+   "link": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ AI/ML",
+   "summary": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model. Insights are generally available, while the optimizer and training options remain in preview. By Steef-Jan Wiggers",
+   "zh": "打通生产trace、专家标注与评测，优化器自动提出并排序指令、技能与模型改动",
+   "zh_title": "Microsoft Foundry新增Agent优化闭环",
+   "short": "Foundry Agent优化器预览",
+   "why": "生产Agent可持续迭代的工程化路径",
+   "weight": 1.0,
+   "published_ts": 1796020260.0
+  },
+  {
+   "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+   "link": "https://pequalnp.com/pnp",
+   "source": "Hacker News",
+   "zh": "HN讨论用众包AI Agent尝试攻克P vs NP问题，素材无更多细节",
+   "zh_title": "众包AI Agent求解P是否等于NP",
+   "short": "众包Agent挑战P vs NP",
+   "why": "探索多Agent协作做数学研究",
+   "weight": 0.9,
+   "published_ts": 1795959784.0
+  },
+  {
+   "title": "sqlite-utils 4.2.2",
+   "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+   "source": "Simon Willison",
+   "summary": "Release: sqlite-utils 4.2.2 \n A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. \n \n \n Tags: sqlite-utils , sqlite",
+   "zh": "较大规模bug修复版本，含多位社区贡献者的修复提交",
+   "zh_title": "sqlite-utils发布4.2.2",
+   "short": "sqlite-utils 4.2.2修复版",
+   "why": "常用SQLite工具链稳定性更新",
+   "weight": 1.1,
+   "published_ts": 1795991302.0
+  },
+  {
+   "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+   "link": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ AI/ML",
+   "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
+   "zh": "pg_pinecone为pgvector列加向量检索，IVF+RaBitQ量化并在检索中过滤，无需账号",
+   "zh_title": "Pinecone开源PostgreSQL向量检索扩展",
+   "short": "pg_pinecone开源PG向量扩展",
+   "why": "改善高选择性查询的过滤性能",
+   "weight": 1.0,
+   "published_ts": 1795939680.0
+  }
+ ]
+}

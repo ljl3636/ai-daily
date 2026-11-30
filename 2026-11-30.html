@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>AI 开发日报 · 11月30日</title>
+<style>
+:root{--fg:#111827;--muted:#6b7280;--line:#e5e7eb;--accent:#2563eb}
+*{box-sizing:border-box}
+body{margin:0;padding:0 18px 36px;background:#fff;color:var(--fg);-webkit-text-size-adjust:100%;
+font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+header{padding:26px 0 14px;border-bottom:1px solid var(--line)}
+h1{margin:0;font-size:22px;letter-spacing:.5px}
+.sub{margin-top:6px;color:var(--muted);font-size:13px}
+.overview{margin-top:16px;padding:12px 14px;background:#f5f8ff;border-radius:10px;font-size:15px;color:#1e3a8a}
+.list{list-style:none;margin:8px 0 0;padding:0;counter-reset:i}
+.list li{position:relative;padding:18px 0 18px 34px;border-bottom:1px solid var(--line);counter-increment:i}
+.list li:before{content:counter(i);position:absolute;left:0;top:20px;width:22px;height:22px;border-radius:50%;
+background:#eef2ff;color:var(--accent);font-size:12px;font-weight:600;text-align:center;line-height:22px}
+.t{display:block;font-size:17px;font-weight:600;color:var(--fg);text-decoration:none;line-height:1.45}
+.meta{margin-top:4px;color:var(--muted);font-size:12px}
+p{margin:8px 0 0;font-size:15px;color:#374151}
+.why{display:inline-block;margin-top:8px;padding:3px 8px;background:#f0fdf4;color:#166534;border-radius:6px;font-size:13px}
+.archive{margin-top:28px}
+.archive h2{font-size:14px;font-weight:600;color:var(--muted);margin:0 0 6px}
+.archive a{display:block;padding:9px 0;color:var(--accent);text-decoration:none;font-size:14px;border-bottom:1px solid #f3f4f6}
+footer{margin-top:26px;color:var(--muted);font-size:12px;text-align:center}
+.tip{margin:14px 0 2px;padding:9px 12px;background:#fffbeb;border:1px solid #fde68a;border-radius:9px;font-size:13px;line-height:1.6;color:#92400e}
+.tip b{font-weight:600}
+.cp{margin-left:6px;padding:3px 10px;border:1px solid #f59e0b;background:#fff;color:#92400e;border-radius:6px;font-size:12px;font-family:inherit}
+.nav{display:inline-block;margin-top:16px;font-size:13px;color:var(--accent);text-decoration:none}
+.arclist{list-style:none;margin:12px 0 0;padding:0}
+.arclist li{border-bottom:1px solid var(--line)}
+.arclist a{display:block;padding:14px 0;text-decoration:none;color:var(--fg)}
+.arclist .hd{display:flex;justify-content:space-between;align-items:baseline}
+.arclist .day{font-size:17px;font-weight:600}
+.arclist .cnt{color:var(--muted);font-size:12px}
+.arclist .ov{margin-top:4px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header><h1>AI 开发日报</h1><div class="sub">2026年11月30日 · 星期一 · 6 条精选</div></header>
+<div class="tip">想以后再看：点右上角 <b>⋯</b> → <b>收藏</b>，以后从「我 → 收藏」随时打开<button type="button" class="cp" id="cp">复制链接</button></div>
+<div class="overview">今日看点：微软Foundry上线Agent优化闭环，Pinecone开源PG向量检索扩展</div>
+<ol class="list">
+<li><a class="t" href="https://arxiv.org/abs/2611.00508">社会压力会影响LLM审计代理判断吗</a><div class="meta">arXiv cs.AI · 3 小时前</div><p>让9个LLM扮演审计助理，测试社会影响压力与职业诱因是否改变其判断</p><div class="why">值得看：揭示代理在委托任务中的可操纵性风险</div></li>
+<li><a class="t" href="https://arxiv.org/abs/2611.35187">Judge AI：GPT-4o能否当法官</a><div class="meta">arXiv cs.AI · 3 小时前</div><p>复现31名美国联邦法官的2x2实验，用模拟战争罪上诉案评估GPT-4o司法能力</p><div class="why">值得看：为LLM司法评测提供对照基准</div></li>
+<li><a class="t" href="https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering">Microsoft Foundry新增Agent优化闭环</a><div class="meta">InfoQ AI/ML · 1 小时前</div><p>打通生产trace、专家标注与评测，优化器自动提出并排序指令、技能与模型改动</p><div class="why">值得看：生产Agent可持续迭代的工程化路径</div></li>
+<li><a class="t" href="https://pequalnp.com/pnp">众包AI Agent求解P是否等于NP</a><div class="meta">Hacker News · 18 小时前</div><p>HN讨论用众包AI Agent尝试攻克P vs NP问题，素材无更多细节</p><div class="why">值得看：探索多Agent协作做数学研究</div></li>
+<li><a class="t" href="https://simonwillison.net/2026/Nov/29/sqlite-utils/">sqlite-utils发布4.2.2</a><div class="meta">Simon Willison · 10 小时前</div><p>较大规模bug修复版本，含多位社区贡献者的修复提交</p><div class="why">值得看：常用SQLite工具链稳定性更新</div></li>
+<li><a class="t" href="https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering">Pinecone开源PostgreSQL向量检索扩展</a><div class="meta">InfoQ AI/ML · 1 天前</div><p>pg_pinecone为pgvector列加向量检索，IVF+RaBitQ量化并在检索中过滤，无需账号</p><div class="why">值得看：改善高选择性查询的过滤性能</div></li>
+</ol>
+<a class="nav" href="index.html">← 全部往期</a>
+<footer>共 6 条 · 由 ai-daily 脚本自动汇总 · 2026-11-30 16:32
+
+<script>
+(function(){var b=document.getElementById('cp');if(!b)return;var t0=b.textContent;
+b.onclick=function(){var u=location.href.split('#')[0];
+var t=document.createElement('textarea');t.value=u;t.setAttribute('readonly','');
+t.style.cssText='position:fixed;top:-1000px;left:0';document.body.appendChild(t);
+t.select();t.setSelectionRange(0,u.length);var ok=false;
+try{ok=document.execCommand('copy')}catch(e){}
+document.body.removeChild(t);
+b.textContent=ok?'已复制':'长按选择复制';
+setTimeout(function(){b.textContent=t0},2000);};})();
+</script>
+
+</body>
+</html>
