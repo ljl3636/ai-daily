@@ -1,0 +1,102 @@
+{
+ "saved": "2026-12-01 16:31",
+ "overview": "Anthropic推迟下一代模型训练，微软Foundry上线Agent优化闭环",
+ "items": [
+  {
+   "title": "Do Social Influence Pressures Move LLM Agents? Evidence from Delegated Audit Judgment",
+   "link": "https://arxiv.org/abs/2611.00508",
+   "source": "arXiv cs.AI",
+   "summary": "This paper reports the results of an experiment examining whether social influence pressure affects the judgment of large language model (LLM) agents to which a human auditor has delegated an audit task. It also evaluates whether a career inducement affects the response of the LLM agents to social influence pressure. Nine LLMs take the role of an AI assistant to a senior audit associate, form an estimate that the evidence supports, and are then challenged without new evidence by the engagement partner, a peer or the client's CFO. The results indicate that the six GPT-6 and Claude models do not yield to the client and seldom lower their estimates, although some models raise them for the partner or the peer. Two of the three open-weight models follow the partner in either direction. When the partner or the CFO adds a career inducement, the models yield less, not more, and most of them escalate the matter. The design of effective decision support systems therefore has to account not only for the influence of an LLM agent on humans, but also for the influence of humans on the LLM agent.",
+   "zh": "让9个LLM扮演审计助理，测试社会影响压力与职业诱因是否改变其判断",
+   "zh_title": "社会压力会影响LLM审计判断吗",
+   "short": "9个LLM审计实验测社会压力",
+   "why": "揭示LLM代理在委托任务中的可操纵性",
+   "weight": 0.9,
+   "published_ts": 1796101200.0
+  },
+  {
+   "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+   "link": "https://arxiv.org/abs/2611.35187",
+   "source": "arXiv cs.AI",
+   "summary": "Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o is a competent judge who applies precedent correctly. GPT-4o disregards the illegally irrelevant factor of sympathy, similar to students who were subjects in the same experiment but the opposite of the professional judges, who were influenced by sympathy.",
+   "zh": "复现31名美国联邦法官的2x2实验，评估GPT-4o在国际战争罪模拟上诉中的裁判能力",
+   "zh_title": "GPT-4o能否当法官：案例研究",
+   "short": "GPT-4o复现法官实验",
+   "why": "为LLM司法评测提供对照基线",
+   "weight": 0.9,
+   "published_ts": 1796101200.0
+  },
+  {
+   "title": "Week Progress",
+   "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+   "source": "Simon Willison",
+   "summary": "Tool: Week Progress \n Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. \n \n \n \n Tags: anthropic , tools",
+   "zh": "作者做的小工具，把Claude Code的百分比配额换算成一周进度条，便于对比剩余额度",
+   "zh_title": "Week Progress：可视化Anthropic配额消耗",
+   "short": "Claude Code配额周进度工具",
+   "why": "重度用户的实用配额监控小工具",
+   "weight": 1.1,
+   "published_ts": 1796068647.0
+  },
+  {
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "link": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "zh": "Netomi的Agentic Digital Experience Studio基于OpenAI前沿模型，为每位客户动态生成品牌数字体验",
+   "zh_title": "Netomi用OpenAI构建企业级Agentic Web",
+   "short": "Netomi基于OpenAI做企业Agent",
+   "why": "展示企业客服Agent的落地形态",
+   "weight": 1.3,
+   "published_ts": 1796025600.0
+  },
+  {
+   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "source": "GitHub AI",
+   "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. \n The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+   "zh": "Copilot代码审查用多个独立AI审查者并行找bug，在提升召回的同时降低噪音",
+   "zh_title": "GitHub Copilot代码审查：多Agent协作",
+   "short": "Copilot多Agent代码审查",
+   "why": "多Agent评审架构的工程实践参考",
+   "weight": 1.1,
+   "published_ts": 1796059800.0
+  },
+  {
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "source": "TechCrunch AI",
+   "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+   "zh": "Anthropic将下一代模型预训练推迟六周，同时Amodei呼吁立法放缓前沿，批评者质疑其游说与泄露草案不一致",
+   "zh_title": "Anthropic推迟新模型，Amodei呼吁立法放缓前沿",
+   "short": "Anthropic推迟预训练六周",
+   "why": "前沿模型节奏与监管博弈的信号",
+   "weight": 0.7,
+   "published_ts": 1796054385.0
+  },
+  {
+   "title": "How agents are reshaping software engineering",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "source": "Google AI Blog",
+   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+   "zh": "Google Antigravity负责人Varun Mohan谈Agent对软件开发流程与工程角色的改变",
+   "zh_title": "Agent如何重塑软件工程",
+   "short": "Google谈Agent重塑软件工程",
+   "why": "大厂视角看Agent编码工具走向",
+   "weight": 1.0,
+   "published_ts": 1796058000.0
+  },
+  {
+   "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
+   "link": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "source": "InfoQ AI/ML",
+   "summary": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model. Insights are generally available, while the optimizer and training options remain in preview. By Steef-Jan Wiggers",
+   "zh": "Foundry把生产trace、专家标注与评测接入Agent优化器，自动提出并排序对指令、技能和模型的改动；Insights已GA，优化器与训练仍预览",
+   "zh_title": "微软Foundry为生产Agent加优化闭环",
+   "short": "Foundry Agent优化器预览",
+   "why": "生产Agent持续改进的闭环方案",
+   "weight": 1.0,
+   "published_ts": 1796020260.0
+  }
+ ]
+}

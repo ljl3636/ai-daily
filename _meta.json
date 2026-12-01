@@ -153,5 +153,10 @@
   "count": 6,
   "overview": "微软Foundry上线Agent优化闭环，Pinecone开源PG向量检索扩展",
   "updated": "2026-11-30 16:32"
+ },
+ "2026-12-01": {
+  "count": 8,
+  "overview": "Anthropic推迟下一代模型训练，微软Foundry上线Agent优化闭环",
+  "updated": "2026-12-01 16:31"
  }
 }
