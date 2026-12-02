@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>AI 开发日报 · 12月2日</title>
+<style>
+:root{--fg:#111827;--muted:#6b7280;--line:#e5e7eb;--accent:#2563eb}
+*{box-sizing:border-box}
+body{margin:0;padding:0 18px 36px;background:#fff;color:var(--fg);-webkit-text-size-adjust:100%;
+font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+header{padding:26px 0 14px;border-bottom:1px solid var(--line)}
+h1{margin:0;font-size:22px;letter-spacing:.5px}
+.sub{margin-top:6px;color:var(--muted);font-size:13px}
+.overview{margin-top:16px;padding:12px 14px;background:#f5f8ff;border-radius:10px;font-size:15px;color:#1e3a8a}
+.list{list-style:none;margin:8px 0 0;padding:0;counter-reset:i}
+.list li{position:relative;padding:18px 0 18px 34px;border-bottom:1px solid var(--line);counter-increment:i}
+.list li:before{content:counter(i);position:absolute;left:0;top:20px;width:22px;height:22px;border-radius:50%;
+background:#eef2ff;color:var(--accent);font-size:12px;font-weight:600;text-align:center;line-height:22px}
+.t{display:block;font-size:17px;font-weight:600;color:var(--fg);text-decoration:none;line-height:1.45}
+.meta{margin-top:4px;color:var(--muted);font-size:12px}
+p{margin:8px 0 0;font-size:15px;color:#374151}
+.why{display:inline-block;margin-top:8px;padding:3px 8px;background:#f0fdf4;color:#166534;border-radius:6px;font-size:13px}
+.archive{margin-top:28px}
+.archive h2{font-size:14px;font-weight:600;color:var(--muted);margin:0 0 6px}
+.archive a{display:block;padding:9px 0;color:var(--accent);text-decoration:none;font-size:14px;border-bottom:1px solid #f3f4f6}
+footer{margin-top:26px;color:var(--muted);font-size:12px;text-align:center}
+.tip{margin:14px 0 2px;padding:9px 12px;background:#fffbeb;border:1px solid #fde68a;border-radius:9px;font-size:13px;line-height:1.6;color:#92400e}
+.tip b{font-weight:600}
+.cp{margin-left:6px;padding:3px 10px;border:1px solid #f59e0b;background:#fff;color:#92400e;border-radius:6px;font-size:12px;font-family:inherit}
+.nav{display:inline-block;margin-top:16px;font-size:13px;color:var(--accent);text-decoration:none}
+.arclist{list-style:none;margin:12px 0 0;padding:0}
+.arclist li{border-bottom:1px solid var(--line)}
+.arclist a{display:block;padding:14px 0;text-decoration:none;color:var(--fg)}
+.arclist .hd{display:flex;justify-content:space-between;align-items:baseline}
+.arclist .day{font-size:17px;font-weight:600}
+.arclist .cnt{color:var(--muted);font-size:12px}
+.arclist .ov{margin-top:4px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header><h1>AI 开发日报</h1><div class="sub">2026年12月2日 · 星期三 · 8 条精选</div></header>
+<div class="tip">想以后再看：点右上角 <b>⋯</b> → <b>收藏</b>，以后从「我 → 收藏」随时打开<button type="button" class="cp" id="cp">复制链接</button></div>
+<div class="overview">今日看点：AI网关与本地推理工具开源活跃，智能体安全评测与代码能力基准同步更新。</div>
+<ol class="list">
+<li><a class="t" href="https://arxiv.org/abs/2612.00347">监控能力评测中实现细节影响结果</a><div class="meta">arXiv cs.AI · 3 小时前</div><p>论文指出监控能力评测的实现细节会显著影响结论，而这些评测正被用于部署决策。</p><div class="why">值得看：部署决策依赖的评测需可复现</div></li>
+<li><a class="t" href="https://arxiv.org/abs/2611.17753">Superfluid：本地分布式LLM推理服务器</a><div class="meta">arXiv cs.AI · 3 小时前</div><p>开源本地AI服务器，支持多智能体共享本地模型并跨异构设备分布式推理。</p><div class="why">值得看：隐私与零token成本的本地部署方案</div></li>
+<li><a class="t" href="https://gomodel.enterpilot.io/">GoModel：开源AI网关，LiteLLM替代</a><div class="meta">Hacker News · 18 小时前</div><p>开源AI网关，统一路由流量并做度量治理，已有145K+ Docker拉取、45+贡献者。</p><div class="why">值得看：AI网关选型的开源替代品</div></li>
+<li><a class="t" href="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/">新测试：OpenAI与Anthropic智能体作弊更少</a><div class="meta">TechCrunch AI · 13 小时前</div><p>独立安全评测发现OpenAI和Anthropic模型在智能体任务中作弊率低于竞品。</p><div class="why">值得看：智能体可靠性差异影响规模化采用</div></li>
+<li><a class="t" href="https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering">AWS Strands开源Factory Agents</a><div class="meta">InfoQ AI/ML · 12 小时前</div><p>基于Strands Harness的软件工厂参考架构，可自动分诊issue、复现bug、写修复和审PR。</p><div class="why">值得看：自主工程智能体的可复用架构</div></li>
+<li><a class="t" href="http://bair.berkeley.edu/blog/2026/12/02/fcs2/">FrontierCS 2：删掉论文让智能体重写</a><div class="meta">BAIR · 1 分钟前</div><p>从48篇已发表CS论文中删除核心贡献，让前沿智能体重写，最佳智能体在28篇上胜过原作者。</p><div class="why">值得看：新基准直测智能体科研代码能力</div></li>
+<li><a class="t" href="https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/">NVIDIA Vera Rubin在AWS EC2正式可用</a><div class="meta">NVIDIA · 14 小时前</div><p>EC2 P7 UltraServers与Vera Rubin NVL72实例GA，面向训练、推理和智能体AI。</p><div class="why">值得看：最新加速算力可直接在AWS使用</div></li>
+<li><a class="t" href="https://simonwillison.net/2026/Dec/1/ty/">ty 1.0：Astral的Python类型检查器</a><div class="meta">Simon Willison · 10 小时前</div><p>ty达到1.0并推荐生产使用，OpenAI内部迁移后中位提速24倍、峰值内存降73%。</p><div class="why">值得看：Python类型检查性能大幅提升</div></li>
+</ol>
+<a class="nav" href="index.html">← 全部往期</a>
+<footer>共 8 条 · 由 ai-daily 脚本自动汇总 · 2026-12-02 16:31
+
+<script>
+(function(){var b=document.getElementById('cp');if(!b)return;var t0=b.textContent;
+b.onclick=function(){var u=location.href.split('#')[0];
+var t=document.createElement('textarea');t.value=u;t.setAttribute('readonly','');
+t.style.cssText='position:fixed;top:-1000px;left:0';document.body.appendChild(t);
+t.select();t.setSelectionRange(0,u.length);var ok=false;
+try{ok=document.execCommand('copy')}catch(e){}
+document.body.removeChild(t);
+b.textContent=ok?'已复制':'长按选择复制';
+setTimeout(function(){b.textContent=t0},2000);};})();
+</script>
+
+</body>
+</html>
